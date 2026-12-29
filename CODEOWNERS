@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @earlavery15-droid
+/src/backend/database.py      @earlavery15-droid
+/src/backend/routers/auth.py  @earlavery15-droid
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @earlavery15-droid
